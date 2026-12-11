@@ -1,0 +1,2 @@
+data/raw/**/*.sxm binary
+data/raw/**/*.dat -text

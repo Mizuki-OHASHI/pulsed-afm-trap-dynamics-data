@@ -1,0 +1,2 @@
+n_traps,n_pairs,distance_min_nm,distance_median_nm,distance_max_nm,mean_squared_log10_difference,all_pairs_mean,p_lower_unadjusted,extreme_count,n_permutations,seed,null_p025,null_p50,null_p975
+84,58,27.9422948,76.1365409,239.659092,0.110659419,0.152726865,0.0232976702,232,10000,20261015,0.111430291,0.15191237,0.198675574

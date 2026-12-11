@@ -1,0 +1,10 @@
+[project]
+name = "pulsed-afm-trap-dynamics-data"
+version = "0.1.0"
+requires-python = "==3.15.*"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "nanonispy==1.1.0",
+    "numpy>=2.5.4",
+    "scipy>=1.18.1",
+]
